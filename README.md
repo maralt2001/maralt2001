@@ -2,6 +2,7 @@
 
 ### I'm currently working on ...
 - javascript & ansible skills
+- genesys cloud cx
 
 <!--
 **maralt2001/maralt2001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
